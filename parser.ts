@@ -15,7 +15,7 @@ export function parseLogLine(rawLine: string): LogEntry | null {
 
   // Guard clause if line doesn't match log format
   if (!match) return null;
-
+  console.log(match);
   // Array destructuring (ignoring match[0] which is the full string)
   const [, timestamp, level, message] = match;
 
